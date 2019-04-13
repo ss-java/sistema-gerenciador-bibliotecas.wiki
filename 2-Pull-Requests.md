@@ -1,0 +1,7 @@
+Os Pull Requests são uma espécie de "pedido" que nós, desenvolvedores, fazemos ao GitHub, para que ele faça a parte difícil de mesclar as nossas mudanças com o código atual, estável, do projeto.
+
+As vantagens de um Pull Request são várias. A mais importante é que o Pull Request, além de checar se as suas mudanças podem ser facilmente mescladas com o código estável do projeto, também mostra claramente para todos os outros integrantes quais arquivos e linhas foram alterados. Isso é muito importante para o processo chamado **Code Review**.
+
+Sempre que você cria uma branch, você cria uma cópia do código do projeto. Você então faz vários commits nesta branch. Uma vez que a branch está pronta - ou seja, o que você estava fazendo nela finalmente acabou - você precisa mesclar suas mudanças com o código do projeto. Você então abre um **Pull Request**.
+
+Todo **Pull Request** precisa ter **pelo menos dois revisores**: o Arquiteto escalado e mais um Desenvolvedor. O Desenvolvedor pode ser o de sua preferência. Fique atento: o melhor revisor é aquele que mais conhece e mais pode contribuir com o código que você escreveu. É importante que, ao escolher o revisor, você saiba as qualidades de cada integrante do seu time.
