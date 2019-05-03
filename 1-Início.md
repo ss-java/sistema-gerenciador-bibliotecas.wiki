@@ -1,5 +1,5 @@
-Olá! Bem vindo ao nosso projeto! :smile:
+Olá! Tudo bem com você? Seja bem-vindo(a) ao projeto **Sistema Gerenciador de Bibliotecas**! Se você quer entender o que é este projeto, dê uma olhada no [nosso README](https://github.com/stanley-java-projects/sistema-gerenciador-bibliotecas).
 
-Como você bem deve saber, esse projeto é fruto de um trabalho prático da disciplina de Arquitetura de Computadores. E para incentivar ao máximo o constante aprendizado de todo o grupo, essa Wiki é onde organizamos todos os nossos padrões. Os padrões nos ajudam a melhorar o trabalho em equipe, além de nos permitir se acostumar com as práticas mais atuais do mercado.
+Essa Wiki é a nossa base oficial de tutoriais e informações a respeito do projeto. É aqui que organizamos os nossos pensamentos e repassamos o nosso conhecimento para os colegas.
 
-Se você você faz parte do grupo de desenvolvimento ou, se por algum motivo, quer contribuir com o nosso projeto, leia as páginas desta Wiki primeiro. Elas são pequenas e podem ser bastante úteis.
+Se você você faz parte do grupo de desenvolvimento ou se quer contribuir com o nosso projeto, leia as páginas desta Wiki primeiro. Elas são pequenas e bastante úteis.
